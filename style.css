@@ -1,0 +1,97 @@
+body{
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+margin-top:70px;
+}
+
+/* HERO */
+#accueil{
+background-size:cover;
+background-position:center;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+#accueil .overlay{
+background-color: rgba(0,0,0,0.6);
+padding:60px;
+border-radius:12px;
+}
+
+/* Sections */
+section{padding:100px 0;}
+
+/* Cards */
+.card{
+transition:0.3s ease;
+}
+.card-hover:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* SLIDER */
+.slider-wrapper{
+position:relative;
+overflow:hidden;
+}
+.slider-track{
+display:flex;
+gap:20px;
+transition: transform 0.5s ease;
+}
+.bien{
+flex:0 0 calc(33.333% - 20px);
+}
+
+/* Flèches */
+.slider-btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:rgba;
+color:white;
+border:none;
+font-size:2rem;
+padding:0 12px;
+cursor:pointer;
+z-index:10;
+border-radius:5px;
+}
+.slider-btn.prev{left:0;}
+.slider-btn.next{right:0;}
+
+/* Responsive */
+@media (max-width:992px){.bien{flex:0 0 calc(50% - 20px);}}
+@media (max-width:576px){.bien{flex:0 0 calc(100% - 20px);}}
+
+#contact{background-color:#f8f9fa;}
+.footer{
+background:hsla(144, 98%, 20%, 0.913);
+color:white;
+}
+
+.footer-top{
+padding:60px 0;
+}
+
+.footer-bottom{
+background:rgba(0,0,0,0.2);
+padding:15px;
+}
+.card-img-top{
+height:230px;
+object-fit:cover;
+}
+
+/* aligner les cartes */
+
+.bien{
+display:flex;
+}
+
+.card{
+width:100%;
+height:100%;
+}
